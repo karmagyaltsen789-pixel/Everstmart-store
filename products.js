@@ -7268,5 +7268,3184 @@ images: [
                 "🚚 Estimated delivery: 5–10 business days"
             ]
         }
-    }
+    },
+
+    bagBifoldWallet: {
+        id: "EM-BAG-005",
+        name: "Bifold Wallet",
+        price: 850,
+        stock: 5,
+        category: "Wallets & Purses",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Design 1 (photo 2)",
+                "quantity": 1,
+                "price": 850
+            },
+            {
+                "label": "Design 2 (photo 3)",
+                "quantity": 1,
+                "price": 850
+            },
+            {
+                "label": "Design 3 (photo 4)",
+                "quantity": 1,
+                "price": 850
+            },
+            {
+                "label": "Design 4 (photo 5)",
+                "quantity": 1,
+                "price": 850
+            },
+            {
+                "label": "Design 5 (photo 6)",
+                "quantity": 1,
+                "price": 850
+            }
+        ],
+        images: [
+            "eb-bifold-wallet-1.jpg",
+            "eb-bifold-wallet-2.jpg",
+            "eb-bifold-wallet-3.jpg",
+            "eb-bifold-wallet-4.jpg",
+            "eb-bifold-wallet-5.jpg",
+            "eb-bifold-wallet-6.jpg"
+        ],
+        description: "A sleek leather bifold wallet featuring multiple card slots, an ID window, and a spacious cash compartment. Crafted for everyday elegance and effortless organization.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Leather"
+                ],
+                [
+                    "Designs",
+                    "Design 1 (photo 2), Design 2 (photo 3), Design 3 (photo 4), Design 4 (photo 5), Design 5 (photo 6)"
+                ],
+                [
+                    "Features",
+                    "Premium leather finish · Bifold construction · Multiple card slots · ID window · Cash compartment · Signature embossed logo"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagCompactWallet: {
+        id: "EM-BAG-006",
+        name: "Compact Wallet",
+        price: 1100,
+        stock: 5,
+        category: "Wallets & Purses",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Design 1 (photo 2)",
+                "quantity": 1,
+                "price": 1100
+            },
+            {
+                "label": "Design 2 (photo 3)",
+                "quantity": 1,
+                "price": 1100
+            },
+            {
+                "label": "Design 3 (photo 4)",
+                "quantity": 1,
+                "price": 1100
+            },
+            {
+                "label": "Design 4 (photo 5)",
+                "quantity": 1,
+                "price": 1100
+            },
+            {
+                "label": "Design 5 (photo 6)",
+                "quantity": 1,
+                "price": 1100
+            },
+            {
+                "label": "Design 6",
+                "quantity": 1,
+                "price": 1100
+            },
+            {
+                "label": "Design 7 (photo 1)",
+                "quantity": 1,
+                "price": 1100
+            },
+            {
+                "label": "Design 8",
+                "quantity": 1,
+                "price": 1100
+            },
+            {
+                "label": "Design 9",
+                "quantity": 1,
+                "price": 1100
+            },
+            {
+                "label": "Design 10",
+                "quantity": 1,
+                "price": 1100
+            },
+            {
+                "label": "Design 11",
+                "quantity": 1,
+                "price": 1100
+            }
+        ],
+        images: [
+            "eb-compact-wallet-1.jpg",
+            "eb-compact-wallet-2.jpg",
+            "eb-compact-wallet-3.jpg",
+            "eb-compact-wallet-4.jpg",
+            "eb-compact-wallet-5.jpg",
+            "eb-compact-wallet-6.jpg"
+        ],
+        description: "A compact black wallet featuring a textured leather finish paired with an elegant woven floral panel. Designed for everyday convenience, it offers dedicated compartments for cash, cards, coins, and IDs while maintaining a sleek and organized profile.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Leather"
+                ],
+                [
+                    "Designs",
+                    "Design 1 (photo 2), Design 2 (photo 3), Design 3 (photo 4), Design 4 (photo 5), Design 5 (photo 6), Design 6, Design 7 (photo 1), Design 8, Design 9, Design 10, Design 11"
+                ],
+                [
+                    "Features",
+                    "Premium textured leather exterior · Black floral woven fabric accent · Multiple card slots · ID window compartment · Zippered coin pocket · Dedicated cash compartment · Secure snap-button closure · Compact everyday design"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagPocketWallet: {
+        id: "EM-BAG-007",
+        name: "Pocket Wallet",
+        price: 1000,
+        stock: 5,
+        category: "Wallets & Purses",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Design 1 (photo 1)",
+                "quantity": 1,
+                "price": 1000
+            },
+            {
+                "label": "Design 2 (photo 2)",
+                "quantity": 1,
+                "price": 1000
+            },
+            {
+                "label": "Design 3 (photo 3)",
+                "quantity": 1,
+                "price": 1000
+            },
+            {
+                "label": "Design 4 (photo 4)",
+                "quantity": 1,
+                "price": 1000
+            },
+            {
+                "label": "Design 5 (photo 5)",
+                "quantity": 1,
+                "price": 1000
+            },
+            {
+                "label": "Design 6 (photo 6)",
+                "quantity": 1,
+                "price": 1000
+            },
+            {
+                "label": "Design 7",
+                "quantity": 1,
+                "price": 1000
+            },
+            {
+                "label": "Design 8",
+                "quantity": 1,
+                "price": 1000,
+                "available": false
+            },
+            {
+                "label": "Design 9",
+                "quantity": 1,
+                "price": 1000
+            },
+            {
+                "label": "Design 10",
+                "quantity": 1,
+                "price": 1000,
+                "available": false
+            },
+            {
+                "label": "Design 11",
+                "quantity": 1,
+                "price": 1000
+            },
+            {
+                "label": "Design 12",
+                "quantity": 1,
+                "price": 1000
+            },
+            {
+                "label": "Design 13",
+                "quantity": 1,
+                "price": 1000
+            },
+            {
+                "label": "Design 14",
+                "quantity": 1,
+                "price": 1000
+            },
+            {
+                "label": "Design 15",
+                "quantity": 1,
+                "price": 1000
+            }
+        ],
+        images: [
+            "eb-pocket-wallet-1.jpg",
+            "eb-pocket-wallet-2.jpg",
+            "eb-pocket-wallet-3.jpg",
+            "eb-pocket-wallet-4.jpg",
+            "eb-pocket-wallet-5.jpg",
+            "eb-pocket-wallet-6.jpg"
+        ],
+        description: "A compact wallet featuring a textured red exterior with an elegant floral woven panel. Designed with dedicated card slots, a cash compartment, ID window, zippered coin pocket, and an external snap pocket for everyday organization in a slim profile.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Leather"
+                ],
+                [
+                    "Designs",
+                    "Design 1 (photo 1), Design 2 (photo 2), Design 3 (photo 3), Design 4 (photo 4), Design 5 (photo 5), Design 6 (photo 6), Design 7, Design 8, Design 9, Design 10, Design 11, Design 12, Design 13, Design 14, Design 15"
+                ],
+                [
+                    "Features",
+                    "Premium textured leather finish · Floral woven fabric accent · Multiple card slots · ID window compartment · Zippered coin pocket · Snap-button exterior pocket · Slim and compact design · Secure snap closure"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagLongWallet: {
+        id: "EM-BAG-008",
+        name: "Long Wallet",
+        price: 1900,
+        stock: 5,
+        category: "Wallets & Purses",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Olive",
+                "quantity": 1,
+                "price": 1900,
+                "available": false
+            },
+            {
+                "label": "Blue",
+                "quantity": 1,
+                "price": 1900,
+                "available": false
+            },
+            {
+                "label": "Red",
+                "quantity": 1,
+                "price": 1900,
+                "available": false
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 1900
+            },
+            {
+                "label": "Green",
+                "quantity": 1,
+                "price": 1900,
+                "available": false
+            },
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 1900,
+                "available": false
+            },
+            {
+                "label": "Gold",
+                "quantity": 1,
+                "price": 1900
+            }
+        ],
+        images: [
+            "eb-long-wallet-1.jpg",
+            "eb-long-wallet-2.jpg",
+            "eb-long-wallet-3.jpg",
+            "eb-long-wallet-4.jpg",
+            "eb-long-wallet-5.jpg",
+            "eb-long-wallet-6.jpg"
+        ],
+        description: "A sophisticated leather wallet designed for everyday elegance and practicality. Crafted with a refined pebbled texture and a structured interior, it combines spacious storage with a polished, timeless finish.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Leather"
+                ],
+                [
+                    "Colours",
+                    "Olive, Blue, Red, Brown, Green, Black, Gold"
+                ],
+                [
+                    "Features",
+                    "Premium pebbled leather with a soft, refined texture · Multiple card slots for organised everyday essentials · Secure zippered compartments for coins and smaller valuables · Spacious sections for cash and other essentials · Gold-tone hardware for an elegant finish · Neat tonal stitching for a clean, premium look · Functional snap closure for added security · Classic taupe colour that pairs effortlessly with any style"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagHybridCanvasTotePack: {
+        id: "EM-BAG-009",
+        name: "Hybrid Canvas Tote-Pack",
+        price: 2800,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 2800
+            },
+            {
+                "label": "Grey",
+                "quantity": 1,
+                "price": 2800
+            },
+            {
+                "label": "Mustard",
+                "quantity": 1,
+                "price": 2800
+            },
+            {
+                "label": "Taupe",
+                "quantity": 1,
+                "price": 2800,
+                "available": false
+            },
+            {
+                "label": "Maroon",
+                "quantity": 1,
+                "price": 2800
+            },
+            {
+                "label": "Blue",
+                "quantity": 1,
+                "price": 2800
+            }
+        ],
+        images: [
+            "eb-hybrid-canvas-tote-pack-1.jpg",
+            "eb-hybrid-canvas-tote-pack-2.jpg",
+            "eb-hybrid-canvas-tote-pack-3.jpg",
+            "eb-hybrid-canvas-tote-pack-4.jpg",
+            "eb-hybrid-canvas-tote-pack-5.jpg",
+            "eb-hybrid-canvas-tote-pack-6.jpg"
+        ],
+        description: "Crafted from durable, premium canvas, this versatile convertible tote backpack seamlessly blends urban style with functional design. Built for everyday adaptability, it functions both as a structured tote bag with top carry handles and an ergonomic backpack with padded, adjustable shoulder straps. The interior features a vibrant contrast lining equipped with a dedicated padded laptop compartment, organized slip pockets, and secure zippered sections. Finished with a protective leatherette base and front flap pocket detailing featuring an signature symbol, it provides an ideal mix of security, comfort, and modern aesthetic.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Canvas with leatherette trim"
+                ],
+                [
+                    "Thoughtful Interior Storage",
+                    "Fully lined contrast interior including a padded laptop sleeve with a securing strap, zippered pouch, and organization pockets."
+                ],
+                [
+                    "Quick-Access External Pockets",
+                    "Front magnetic flap pocket, side slots for water bottles or small items, and a rear hidden anti-theft zipper pocket."
+                ],
+                [
+                    "Comfort & Security",
+                    "Padded back panel, attachment loops on shoulder straps, and a secure top main zipper closure."
+                ],
+                [
+                    "Colours",
+                    "Black, Grey, Mustard, Taupe, Maroon, Blue"
+                ],
+                [
+                    "Features",
+                    "Durable Canvas & Reinforced Base: High-grade canvas exterior paired with a wipe-clean bottom panel for extra longevity and structure · 2-in-1 Convertible Design: Easily transitions between a backpack and a tote bag using integrated top grab handles and padded, breathable mesh shoulder straps"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagZipPurse: {
+        id: "EM-BAG-010",
+        name: "Zip Purse",
+        price: 1600,
+        stock: 5,
+        category: "Wallets & Purses",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Mustard",
+                "quantity": 1,
+                "price": 1600
+            },
+            {
+                "label": "Maroon",
+                "quantity": 1,
+                "price": 1600
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 1600
+            },
+            {
+                "label": "Blue",
+                "quantity": 1,
+                "price": 1600
+            },
+            {
+                "label": "Mustard 2",
+                "quantity": 1,
+                "price": 1600
+            },
+            {
+                "label": "Orange",
+                "quantity": 1,
+                "price": 1600,
+                "available": false
+            },
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 1600
+            },
+            {
+                "label": "Orange 2",
+                "quantity": 1,
+                "price": 1600
+            },
+            {
+                "label": "Brown 2",
+                "quantity": 1,
+                "price": 1600
+            }
+        ],
+        images: [
+            "eb-zip-purse-1.jpg",
+            "eb-zip-purse-2.jpg",
+            "eb-zip-purse-3.jpg",
+            "eb-zip-purse-4.jpg",
+            "eb-zip-purse-5.jpg",
+            "eb-zip-purse-6.jpg"
+        ],
+        description: "A spacious zip-around wallet crafted with a premium textured finish and an intricately woven front panel. Designed for everyday organization, it features multiple compartments for cards, cash, coins, and other essentials, along with a detachable wrist strap for convenient carrying.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Leather"
+                ],
+                [
+                    "Colours",
+                    "Mustard, Maroon, Brown, Blue, Mustard 2, Orange, Black, Orange 2, Brown 2"
+                ],
+                [
+                    "Features",
+                    "Premium textured leather finish · Intricate woven front panel design · Secure zip-around closure · Multiple card slots and compartments · Dedicated zippered coin pocket · Spacious interior organization · Detachable wrist strap · Lightweight and travel-friendly"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagTwoSidedPurse: {
+        id: "EM-BAG-011",
+        name: "Two Sided Purse",
+        price: 2200,
+        stock: 5,
+        category: "Wallets & Purses",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Design 1 (photo 1)",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Design 2 (photo 2)",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Design 3 (photo 3)",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Design 4 (photo 4)",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Design 5 (photo 5)",
+                "quantity": 1,
+                "price": 2200,
+                "available": false
+            },
+            {
+                "label": "Design 6 (photo 6)",
+                "quantity": 1,
+                "price": 2200,
+                "available": false
+            },
+            {
+                "label": "Design 7",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Design 8",
+                "quantity": 1,
+                "price": 2200,
+                "available": false
+            },
+            {
+                "label": "Design 9",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Design 10",
+                "quantity": 1,
+                "price": 2200,
+                "available": false
+            },
+            {
+                "label": "Design 11",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Design 12",
+                "quantity": 1,
+                "price": 2200
+            }
+        ],
+        images: [
+            "eb-two-sided-purse-1.jpg",
+            "eb-two-sided-purse-2.jpg",
+            "eb-two-sided-purse-3.jpg",
+            "eb-two-sided-purse-4.jpg",
+            "eb-two-sided-purse-5.jpg",
+            "eb-two-sided-purse-6.jpg"
+        ],
+        description: "A refined long wallet crafted from premium leather and woven heritage textiles. Featuring multiple card slots, ID windows, a coin pocket, and spacious compartments for everyday organization.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Leather"
+                ],
+                [
+                    "Designs",
+                    "Design 1 (photo 1), Design 2 (photo 2), Design 3 (photo 3), Design 4 (photo 4), Design 5 (photo 5), Design 6 (photo 6), Design 7, Design 8, Design 9, Design 10, Design 11, Design 12"
+                ],
+                [
+                    "Features",
+                    "Premium leather finish · Heritage woven fabric panel · Magnetic closure · Multiple card slots · Dual ID windows · Zippered coin pocket · Full-length cash compartments"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagNorWallet: {
+        id: "EM-BAG-012",
+        name: "Nor Wallet",
+        price: 1250,
+        stock: 5,
+        category: "Wallets & Purses",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 1250
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 1250
+            },
+            {
+                "label": "Taupe",
+                "quantity": 1,
+                "price": 1250,
+                "available": false
+            }
+        ],
+        images: [
+            "eb-nor-wallet-1.jpg",
+            "eb-nor-wallet-2.jpg",
+            "eb-nor-wallet-3.jpg"
+        ],
+        description: "A refined leather wallet designed for everyday elegance and practicality. Crafted with a textured finish and featuring an embossed Tibetan-inspired endless knot motif, it combines a timeless look with thoughtful organization. The compact design keeps your essentials neatly secured while remaining easy to carry.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Leather"
+                ],
+                [
+                    "Colours",
+                    "Black, Brown, Taupe"
+                ],
+                [
+                    "Features",
+                    "Genuine leather construction with a textured, premium finish · Embossed Tibetan Endless Knot motif for a distinctive cultural touch · Multiple card slots for organized storage · Dedicated cash compartment for notes · Zipped inner compartment for coins and small valuables · Snap-button closure for secure storage · Compact and practical design for everyday use · Striped fabric lining adds a subtle refined detail"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagPrintedHoboBag: {
+        id: "EM-BAG-013",
+        name: "Printed Hobo Bag",
+        price: 4300,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Cream",
+                "quantity": 1,
+                "price": 4300
+            },
+            {
+                "label": "Maroon",
+                "quantity": 1,
+                "price": 4300
+            },
+            {
+                "label": "Blue",
+                "quantity": 1,
+                "price": 4300
+            },
+            {
+                "label": "Silver",
+                "quantity": 1,
+                "price": 4300
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 4300
+            },
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 4300
+            },
+            {
+                "label": "Red",
+                "quantity": 1,
+                "price": 4300
+            },
+            {
+                "label": "Gray",
+                "quantity": 1,
+                "price": 4300
+            },
+            {
+                "label": "Mustard",
+                "quantity": 1,
+                "price": 4300
+            },
+            {
+                "label": "Light Brown",
+                "quantity": 1,
+                "price": 4300
+            },
+            {
+                "label": "Ivory",
+                "quantity": 1,
+                "price": 4300
+            }
+        ],
+        images: [
+            "eb-printed-hobo-bag-1.jpg",
+            "eb-printed-hobo-bag-2.jpg",
+            "eb-printed-hobo-bag-3.jpg",
+            "eb-printed-hobo-bag-4.jpg",
+            "eb-printed-hobo-bag-5.jpg",
+            "eb-printed-hobo-bag-6.jpg"
+        ],
+        description: "A stylish everyday hobo bag crafted from vegan leather, featuring a distinctive printed Tibetan-inspired pattern and a comfortable single shoulder strap. Designed for both style and practicality, it has a spacious interior with a small matching pouch to keep your essentials organized.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Vegan leather"
+                ],
+                [
+                    "Pattern",
+                    "Printed Tibetan-inspired motif"
+                ],
+                [
+                    "Interior",
+                    "Spacious main compartment"
+                ],
+                [
+                    "Includes",
+                    "Small inner pouch for easy organization"
+                ],
+                [
+                    "Closure",
+                    "Secure magnetic snap"
+                ],
+                [
+                    "Strap",
+                    "Adjustable shoulder strap with gold-tone hardware"
+                ],
+                [
+                    "Style",
+                    "Everyday hobo / shoulder bag"
+                ],
+                [
+                    "Colours",
+                    "Cream, Maroon, Blue, Silver, Brown, Black, Red, Gray, Mustard, Light Brown, Ivory"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagMiniTopHandleBag: {
+        id: "EM-BAG-014",
+        name: "Mini Top Handle Bag",
+        price: 2800,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Crimson",
+                "quantity": 1,
+                "price": 2800
+            },
+            {
+                "label": "Blue",
+                "quantity": 1,
+                "price": 2800,
+                "available": false
+            },
+            {
+                "label": "Orange",
+                "quantity": 1,
+                "price": 2800,
+                "available": false
+            },
+            {
+                "label": "Red",
+                "quantity": 1,
+                "price": 2800,
+                "available": false
+            },
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 2800,
+                "available": false
+            },
+            {
+                "label": "Teal",
+                "quantity": 1,
+                "price": 2800,
+                "available": false
+            },
+            {
+                "label": "Sage",
+                "quantity": 1,
+                "price": 2800,
+                "available": false
+            },
+            {
+                "label": "Gold",
+                "quantity": 1,
+                "price": 2800,
+                "available": false
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 2800,
+                "available": false
+            }
+        ],
+        images: [
+            "eb-mini-top-handle-bag-1.jpg",
+            "eb-mini-top-handle-bag-2.jpg",
+            "eb-mini-top-handle-bag-3.jpg",
+            "eb-mini-top-handle-bag-4.jpg",
+            "eb-mini-top-handle-bag-5.jpg",
+            "eb-mini-top-handle-bag-6.jpg"
+        ],
+        description: "A timeless blend of craftsmanship and tradition, this elegant handbag combines genuine leather with intricately woven brocade fabric. The structured silhouette, detailed textile work, and polished gold-tone hardware give it a refined look that works beautifully for both special occasions and everyday styling.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Leather"
+                ],
+                [
+                    "Colours",
+                    "Crimson, Blue, Orange, Red, Black, Teal, Sage, Gold, Brown"
+                ],
+                [
+                    "Features",
+                    "Made with genuine leather · Intricately woven brocade fabric detailing · Structured, elegant silhouette · Gold-tone metal hardware · Secure flap closure with signature clasp · Zippered central compartment for organized storage · Spacious interior with multiple compartments · Adjustable and detachable shoulder strap · Protective metal feet on the base · Available in multiple color and brocade combinations"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagSpaciousSlingBag: {
+        id: "EM-BAG-015",
+        name: "Spacious Sling Bag",
+        price: 1700,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Olive",
+                "quantity": 1,
+                "price": 1700
+            },
+            {
+                "label": "Maroon",
+                "quantity": 1,
+                "price": 1700
+            },
+            {
+                "label": "Grey",
+                "quantity": 1,
+                "price": 1700
+            },
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 1700
+            },
+            {
+                "label": "Silver",
+                "quantity": 1,
+                "price": 1700
+            }
+        ],
+        images: [
+            "eb-spacious-sling-bag-1.jpg",
+            "eb-spacious-sling-bag-2.jpg",
+            "eb-spacious-sling-bag-3.jpg",
+            "eb-spacious-sling-bag-4.jpg",
+            "eb-spacious-sling-bag-5.jpg"
+        ],
+        description: "A stylish and functional crossbody bag designed for everyday use, combining a sleek contemporary look with practical organization. Its spacious compartments, multiple zippered pockets, and adjustable strap make it ideal for keeping essentials secure and easily accessible while on the go.",
+        details: {
+            productDetails: [
+                [
+                    "Colours",
+                    "Olive, Maroon, Grey, Black, Silver"
+                ],
+                [
+                    "Features",
+                    "Spacious multi-compartment design for organized storage · Multiple zippered pockets for secure access to essentials · Adjustable crossbody strap for comfortable, customized wear · Durable, lightweight construction suitable for everyday use · Front decorative woven detailing adds a distinctive touch · Back zippered pocket provides additional secure storage · Organized interior with dedicated pockets and compartments · Versatile design suitable for travel, work, shopping, and daily outings"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagKotaTote: {
+        id: "EM-BAG-016",
+        name: "Kota Tote",
+        price: 1450,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Mustard",
+                "quantity": 1,
+                "price": 1450,
+                "available": false
+            },
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 1450
+            },
+            {
+                "label": "Tan",
+                "quantity": 1,
+                "price": 1450
+            },
+            {
+                "label": "Navy",
+                "quantity": 1,
+                "price": 1450,
+                "available": false
+            },
+            {
+                "label": "Grey",
+                "quantity": 1,
+                "price": 1450,
+                "available": false
+            },
+            {
+                "label": "Beige",
+                "quantity": 1,
+                "price": 1450,
+                "available": false
+            }
+        ],
+        images: [
+            "eb-kota-tote-1.jpg",
+            "eb-kota-tote-2.jpg",
+            "eb-kota-tote-3.jpg",
+            "eb-kota-tote-4.jpg",
+            "eb-kota-tote-5.jpg",
+            "eb-kota-tote-6.jpg"
+        ],
+        description: "A versatile everyday tote designed for effortless carry and understated style. Crafted in durable canvas with thoughtful detailing, the Kora combines a spacious interior with a secure zippered compartment, sturdy handles, and an adjustable shoulder strap—making it easy to carry from workdays to weekends.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Canvas with leatherette trim"
+                ],
+                [
+                    "Colours",
+                    "Mustard, Black, Tan, Navy, Grey, Beige"
+                ],
+                [
+                    "Features",
+                    "Durable canvas construction · Spacious everyday interior · Inner zippered compartment for essentials · Dual top handles for hand carry · Adjustable, detachable shoulder strap · Front slip pocket for quick-access items · Signature motif embroidery · Antique-finish metal hardware · Designed for everyday use · Available in multiple colours"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagDualSlingBag: {
+        id: "EM-BAG-017",
+        name: "Dual Sling Bag",
+        price: 2200,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Maroon",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Red",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Blue",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Hazel",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Orange",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Navy",
+                "quantity": 1,
+                "price": 2200
+            }
+        ],
+        images: [
+            "eb-dual-sling-bag-1.jpg",
+            "eb-dual-sling-bag-2.jpg",
+            "eb-dual-sling-bag-3.jpg",
+            "eb-dual-sling-bag-4.jpg",
+            "eb-dual-sling-bag-5.jpg",
+            "eb-dual-sling-bag-6.jpg"
+        ],
+        description: "A sleek and versatile mini pouch designed for effortless everyday use. Its structured silhouette, textured finish, and refined gold hardware give it a timeless, elevated look, while the compact design makes it perfect for carrying your essentials without the bulk.",
+        details: {
+            productDetails: [
+                [
+                    "Colours",
+                    "Black, Brown, Maroon, Red, Blue, Hazel, Orange, Navy"
+                ],
+                [
+                    "Features",
+                    "Premium textured black finish · Compact and lightweight design · Secure gold-tone zipper closure · Elegant gold-tone hardware · Spacious enough for everyday essentials · Clean, minimal silhouette · Easy to style for both casual and formal looks"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagGochenShoulderBag: {
+        id: "EM-BAG-018",
+        name: "Gochen Shoulder Bag",
+        price: 3300,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 3300,
+                "available": false
+            },
+            {
+                "label": "Beige",
+                "quantity": 1,
+                "price": 3300
+            },
+            {
+                "label": "Maroon",
+                "quantity": 1,
+                "price": 3300
+            },
+            {
+                "label": "Green",
+                "quantity": 1,
+                "price": 3300
+            },
+            {
+                "label": "Olive",
+                "quantity": 1,
+                "price": 3300,
+                "available": false
+            },
+            {
+                "label": "Blue",
+                "quantity": 1,
+                "price": 3300
+            }
+        ],
+        images: [
+            "eb-gochen-shoulder-bag-1.jpg",
+            "eb-gochen-shoulder-bag-2.jpg",
+            "eb-gochen-shoulder-bag-3.jpg",
+            "eb-gochen-shoulder-bag-4.jpg",
+            "eb-gochen-shoulder-bag-5.jpg",
+            "eb-gochen-shoulder-bag-6.jpg"
+        ],
+        description: "A sleek and versatile shoulder bag designed with a clean silhouette and refined detailing. Its textured finish, polished gold hardware, and convenient front zip pocket make it an elegant everyday companion while keeping your essentials organized.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Textured leather finish"
+                ],
+                [
+                    "Design",
+                    "Structured shoulder bag with a curved silhouette"
+                ],
+                [
+                    "Front",
+                    "Secure zip pocket for easy-access essentials"
+                ],
+                [
+                    "Hardware",
+                    "Gold-tone hardware and zipper detailing"
+                ],
+                [
+                    "Strap",
+                    "Adjustable shoulder strap"
+                ],
+                [
+                    "Interior",
+                    "Spacious main compartment for everyday essentials"
+                ],
+                [
+                    "Colours",
+                    "Black, Beige, Maroon, Green, Olive, Blue"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagMiniMoonBag: {
+        id: "EM-BAG-019",
+        name: "Mini Moon Bag",
+        price: 1300,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 1300
+            },
+            {
+                "label": "Tan",
+                "quantity": 1,
+                "price": 1300
+            },
+            {
+                "label": "Beige",
+                "quantity": 1,
+                "price": 1300,
+                "available": false
+            },
+            {
+                "label": "Maroon",
+                "quantity": 1,
+                "price": 1300,
+                "available": false
+            },
+            {
+                "label": "Navy",
+                "quantity": 1,
+                "price": 1300
+            }
+        ],
+        images: [
+            "eb-mini-moon-bag-1.jpg",
+            "eb-mini-moon-bag-2.jpg",
+            "eb-mini-moon-bag-3.jpg",
+            "eb-mini-moon-bag-4.jpg",
+            "eb-mini-moon-bag-5.jpg"
+        ],
+        description: "A practical everyday crossbody bag crafted from durable canvas fabric, designed with a compact yet spacious profile. It features multiple zippered compartments and a neatly finished interior lining, making it easy to keep your essentials organized while maintaining a clean, understated look.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Canvas with leatherette trim"
+                ],
+                [
+                    "Colours",
+                    "Black, Tan, Beige, Maroon, Navy"
+                ],
+                [
+                    "Features",
+                    "Durable canvas fabric · Spacious main compartment with inner zip pocket · Front zippered pocket for quick access · Adjustable woven shoulder strap · Secure metal zipper closures · Lightweight and comfortable for everyday use · Suitable for casual outings, travel, and daily essentials"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagEmbossedToteBag: {
+        id: "EM-BAG-020",
+        name: "Embossed Tote Bag",
+        price: 3700,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 3700
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 3700
+            },
+            {
+                "label": "Light Brown",
+                "quantity": 1,
+                "price": 3700
+            }
+        ],
+        images: [
+            "eb-embossed-tote-bag-1.jpg",
+            "eb-embossed-tote-bag-2.jpg",
+            "eb-embossed-tote-bag-3.jpg"
+        ],
+        description: "A structured everyday tote designed for work, travel, and daily essentials. Featuring a secure zip-top closure, spacious interior with a center zip divider, and dedicated pockets to keep everything organized while maintaining a clean, elegant silhouette. Comes with a matching detachable pouch for cosmetics, accessories, or everyday essentials. Spacious interior with ample room for daily necessities. Secure full-zip closure for added security. Center zip divider compartment for better organization. Interior zip pocket for valuables. Durable structured design that holds its shape. Comfortable shoulder straps for everyday comfort. Elegant embossed exterior with premium metal logo. Designed for work, travel, and everyday elegance.",
+        details: {
+            productDetails: [
+                [
+                    "Colours",
+                    "Black, Brown, Light Brown"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagUltimateBackpack: {
+        id: "EM-BAG-021",
+        name: "Ultimate Backpack",
+        price: 3300,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 3300,
+                "available": false
+            },
+            {
+                "label": "Mustard",
+                "quantity": 1,
+                "price": 3300,
+                "available": false
+            },
+            {
+                "label": "Orange",
+                "quantity": 1,
+                "price": 3300,
+                "available": false
+            },
+            {
+                "label": "Green",
+                "quantity": 1,
+                "price": 3300,
+                "available": false
+            },
+            {
+                "label": "Beige",
+                "quantity": 1,
+                "price": 3300
+            },
+            {
+                "label": "Olive",
+                "quantity": 1,
+                "price": 3300,
+                "available": false
+            },
+            {
+                "label": "Sage",
+                "quantity": 1,
+                "price": 3300,
+                "available": false
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 3300
+            }
+        ],
+        images: [
+            "eb-ultimate-backpack-1.jpg",
+            "eb-ultimate-backpack-2.jpg",
+            "eb-ultimate-backpack-3.jpg",
+            "eb-ultimate-backpack-4.jpg",
+            "eb-ultimate-backpack-5.jpg",
+            "eb-ultimate-backpack-6.jpg"
+        ],
+        description: "Featuring a spacious main compartment, a dedicated padded laptop sleeve, and quick-access pockets, it keeps your essentials organized while maintaining a sleek, modern look.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Vegan leather"
+                ],
+                [
+                    "Colours",
+                    "Black, Mustard, Orange, Green, Beige, Olive, Sage, Brown"
+                ],
+                [
+                    "Features",
+                    "Spacious main compartment with drawstring and flap closure · Padded laptop compartment for secure device storage · Full clamshell opening for easy packing and access · Quick-access side zipper to the main compartment · Front zip pocket for everyday essentials · Side utility pocket for a bottle or umbrella · Padded shoulder straps and breathable back panel for all-day comfort · Durable, water-resistant fabric with premium vegan leather accents · Adjustable front compression straps for a secure fit · Ideal for work, college, travel, and daily commuting"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagMuseHoboBag: {
+        id: "EM-BAG-022",
+        name: "Muse Hobo Bag",
+        price: 4600,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Light Brown",
+                "quantity": 1,
+                "price": 4600
+            },
+            {
+                "label": "Burgundy",
+                "quantity": 1,
+                "price": 4600
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 4600
+            },
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 4600
+            }
+        ],
+        images: [
+            "eb-muse-hobo-bag-1.jpg",
+            "eb-muse-hobo-bag-2.jpg",
+            "eb-muse-hobo-bag-3.jpg",
+            "eb-muse-hobo-bag-4.jpg"
+        ],
+        description: "Elevate your everyday style with this elegant hobo bag, crafted from premium embossed PU leather featuring a signature monogram pattern for a refined, textured finish. Designed with a spacious interior and a relaxed silhouette, it’s the perfect blend of sophistication and practicality for work, travel, or everyday use.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Leather"
+                ],
+                [
+                    "Colours",
+                    "Light Brown, Burgundy, Brown, Black"
+                ],
+                [
+                    "Features",
+                    "Premium embossed PU leather · Signature embossed monogram pattern · Spacious main compartment · Interior zip pocket for valuables · Slip pocket for quick-access essentials · Magnetic snap closure · Comfortable single shoulder strap · Lightweight, durable, and easy to maintain · Ideal for daily use, office, shopping, and travel"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagTraverseBag: {
+        id: "EM-BAG-023",
+        name: "Traverse Bag",
+        price: 3000,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Mustard",
+                "quantity": 1,
+                "price": 3000,
+                "available": false
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 3000,
+                "available": false
+            },
+            {
+                "label": "Navy",
+                "quantity": 1,
+                "price": 3000,
+                "available": false
+            },
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 3000
+            },
+            {
+                "label": "Grey",
+                "quantity": 1,
+                "price": 3000,
+                "available": false
+            },
+            {
+                "label": "Beige",
+                "quantity": 1,
+                "price": 3000
+            }
+        ],
+        images: [
+            "eb-traverse-bag-1.jpg",
+            "eb-traverse-bag-2.jpg",
+            "eb-traverse-bag-3.jpg",
+            "eb-traverse-bag-4.jpg",
+            "eb-traverse-bag-5.jpg",
+            "eb-traverse-bag-6.jpg"
+        ],
+        description: "Designed for everyday movement, this backpack combines a clean, structured silhouette with practical organization for work, travel, or daily commutes. Crafted with durable materials and a spacious interior, it keeps your essentials organized while maintaining a sleek, modern look.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Leather"
+                ],
+                [
+                    "Colours",
+                    "Mustard, Brown, Navy, Black, Grey, Beige"
+                ],
+                [
+                    "Features",
+                    "Spacious main compartment with padded laptop sleeve · Front quick-access zip pocket for everyday essentials · Multiple interior organizer pockets and secure zip compartment · Side utility pockets for accessories and bottles · Padded breathable back panel for enhanced comfort · Adjustable shoulder straps with chest buckle for added support · Durable, water-resistant fabric with premium leatherette accents · Comfortable top carry handle · Signature endless knot emblem · Ideal for work, college, travel, and everyday use"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagMiniCompactBackpack: {
+        id: "EM-BAG-024",
+        name: "Mini Compact Backpack",
+        price: 1700,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Gray",
+                "quantity": 1,
+                "price": 1700
+            },
+            {
+                "label": "Beige",
+                "quantity": 1,
+                "price": 1700
+            },
+            {
+                "label": "Green",
+                "quantity": 1,
+                "price": 1700
+            },
+            {
+                "label": "Olive",
+                "quantity": 1,
+                "price": 1700,
+                "available": false
+            },
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 1700
+            },
+            {
+                "label": "Yellow",
+                "quantity": 1,
+                "price": 1700
+            },
+            {
+                "label": "Silver",
+                "quantity": 1,
+                "price": 1700
+            },
+            {
+                "label": "Light Blue",
+                "quantity": 1,
+                "price": 1700
+            },
+            {
+                "label": "Dark Brown",
+                "quantity": 1,
+                "price": 1700,
+                "available": false
+            },
+            {
+                "label": "Tan",
+                "quantity": 1,
+                "price": 1700,
+                "available": false
+            }
+        ],
+        images: [
+            "eb-mini-compact-backpack-1.jpg",
+            "eb-mini-compact-backpack-2.jpg",
+            "eb-mini-compact-backpack-3.jpg",
+            "eb-mini-compact-backpack-4.jpg",
+            "eb-mini-compact-backpack-5.jpg",
+            "eb-mini-compact-backpack-6.jpg"
+        ],
+        description: "A practical backpack designed for everyday use, featuring a main compartment, multiple zip pockets, and adjustable shoulder straps for comfortable carrying. Its compact size makes it ideal for organizing daily essentials while maintaining a clean and functional design. Height of 12”.",
+        details: {
+            productDetails: [
+                [
+                    "Colours",
+                    "Gray, Beige, Green, Olive, Black, Yellow, Silver, Light Blue, Dark Brown, Tan"
+                ],
+                [
+                    "Features",
+                    "Spacious main compartment · Front zip pocket for quick-access items · Interior zip pocket for secure storage · Adjustable shoulder straps · Top carry handle · Lightweight construction · Multiple storage compartments · Secure zipper closures · Durable hardware details · Compact and easy-to-carry design"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagCompactBackpack: {
+        id: "EM-BAG-025",
+        name: "Compact Backpack",
+        price: 2200,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Tan",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Grey",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Slate Blue",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Lime",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 2200
+            },
+            {
+                "label": "Olive",
+                "quantity": 1,
+                "price": 2200
+            }
+        ],
+        images: [
+            "eb-compact-backpack-1.jpg",
+            "eb-compact-backpack-2.jpg",
+            "eb-compact-backpack-3.jpg",
+            "eb-compact-backpack-4.jpg",
+            "eb-compact-backpack-5.jpg",
+            "eb-compact-backpack-6.jpg"
+        ],
+        description: "Designed for everyday commutes, work, and travel, this backpack blends a clean, modern aesthetic with practical functionality. Made from durable, lightweight, water-resistant fabric, it features a spacious main compartment, a padded laptop sleeve, and thoughtfully placed pockets to keep your essentials organized throughout the day.",
+        details: {
+            productDetails: [
+                [
+                    "Colours",
+                    "Tan, Grey, Slate Blue, Brown, Lime, Black, Olive"
+                ],
+                [
+                    "Features",
+                    "Fits laptops up to 14 inches · Dedicated padded laptop compartment · Spacious main compartment for daily essentials · Quick-access front zip pocket · Dual side pockets for bottles or umbrellas · Comfortable padded back panel & shoulder straps · Adjustable chest strap for added stability · Durable, lightweight & water-resistant fabric · Premium smooth-glide zippers · Ideal for work, college, travel & everyday use"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagLaptopBackpack: {
+        id: "EM-BAG-026",
+        name: "Laptop Backpack",
+        price: 3100,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 3100
+            },
+            {
+                "label": "Grey",
+                "quantity": 1,
+                "price": 3100
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 3100,
+                "available": false
+            },
+            {
+                "label": "Light Brown",
+                "quantity": 1,
+                "price": 3100
+            },
+            {
+                "label": "Lime",
+                "quantity": 1,
+                "price": 3100
+            },
+            {
+                "label": "Beige",
+                "quantity": 1,
+                "price": 3100
+            }
+        ],
+        images: [
+            "eb-laptop-backpack-1.jpg",
+            "eb-laptop-backpack-2.jpg",
+            "eb-laptop-backpack-3.jpg",
+            "eb-laptop-backpack-4.jpg",
+            "eb-laptop-backpack-5.jpg",
+            "eb-laptop-backpack-6.jpg"
+        ],
+        description: "Designed for everyday versatility, this backpack combines a clean, modern silhouette with practical organization. Its spacious interior, dedicated compartments, and comfortable padded back panel make it an ideal companion for work, college, travel, or daily commutes.",
+        details: {
+            productDetails: [
+                [
+                    "Colours",
+                    "Black, Grey, Brown, Light Brown, Lime, Beige"
+                ],
+                [
+                    "Features",
+                    "Spacious main compartment with multiple organizer pockets · Padded laptop sleeve with secure retaining strap · Front quick-access zip pocket for everyday essentials · Breathable padded back panel for enhanced comfort · Ergonomic adjustable shoulder straps · Durable, lightweight, water-resistant fabric · Premium YKK zippers for smooth, reliable performance · Side compartment for bottles or accessories · Minimalist design suitable for work, travel, and everyday use"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagMiniBag: {
+        id: "EM-BAG-027",
+        name: "Mini Bag",
+        price: 3100,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Green",
+                "quantity": 1,
+                "price": 3100,
+                "available": false
+            },
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 3100,
+                "available": false
+            },
+            {
+                "label": "Burgundy",
+                "quantity": 1,
+                "price": 3100,
+                "available": false
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 3100,
+                "available": false
+            },
+            {
+                "label": "Blue",
+                "quantity": 1,
+                "price": 3100,
+                "available": false
+            },
+            {
+                "label": "Navy",
+                "quantity": 1,
+                "price": 3100,
+                "available": false
+            },
+            {
+                "label": "Orange",
+                "quantity": 1,
+                "price": 3100,
+                "available": false
+            },
+            {
+                "label": "Light Brown",
+                "quantity": 1,
+                "price": 3100
+            }
+        ],
+        images: [
+            "eb-mini-bag-1.jpg",
+            "eb-mini-bag-2.jpg",
+            "eb-mini-bag-3.jpg",
+            "eb-mini-bag-4.jpg",
+            "eb-mini-bag-5.jpg",
+            "eb-mini-bag-6.jpg"
+        ],
+        description: "Featuring an intricately woven brocade exterior with premium vegan leather accents, this versatile piece can be carried as a backpack, shoulder bag, or handbag, making it the perfect companion for work, travel, or casual outings.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Vegan leather"
+                ],
+                [
+                    "Colours",
+                    "Green, Black, Burgundy, Brown, Blue, Navy, Orange, Light Brown"
+                ],
+                [
+                    "Features",
+                    "Premium brocade fabric with vegan leather trim · 3-in-1 design – use as a backpack, shoulder bag, or handbag · Spacious main compartment for daily essentials · Interior zip pocket for valuables · Slip pocket for quick-access items · Secure flap closure with zippered main compartment · Adjustable and detachable straps for versatile carrying · Gold-tone hardware for a premium finish · Soft interior lining to help protect your belongings"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagMessengerBag: {
+        id: "EM-BAG-028",
+        name: "Messenger Bag",
+        price: 3300,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 3300
+            },
+            {
+                "label": "Grey",
+                "quantity": 1,
+                "price": 3300
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 3300
+            }
+        ],
+        images: [
+            "eb-messenger-bag-1.jpg",
+            "eb-messenger-bag-2.jpg",
+            "eb-messenger-bag-3.jpg"
+        ],
+        description: "A compact crossbody bag designed for everyday convenience. Featuring a spacious dual-compartment interior, secure zip closure, and an adjustable padded shoulder strap, it offers practical storage in a clean, modern design.",
+        details: {
+            productDetails: [
+                [
+                    "Colours",
+                    "Black, Grey, Brown"
+                ],
+                [
+                    "Features",
+                    "Dual-compartment interior for organized storage · Internal divider pocket · Secure top zip closure · Adjustable shoulder strap · Padded shoulder support for added comfort · Signature endless knot embossing · Premium metal logo and hardware · Ideal for everyday use, work, and travel"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagAtlasCardHolder: {
+        id: "EM-BAG-029",
+        name: "Atlas Card Holder",
+        price: 950,
+        stock: 5,
+        category: "Wallets & Purses",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 950
+            },
+            {
+                "label": "Dark Blue",
+                "quantity": 1,
+                "price": 950,
+                "available": false
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 950
+            },
+            {
+                "label": "Silver",
+                "quantity": 1,
+                "price": 950
+            },
+            {
+                "label": "Red",
+                "quantity": 1,
+                "price": 950,
+                "available": false
+            },
+            {
+                "label": "Green",
+                "quantity": 1,
+                "price": 950
+            }
+        ],
+        images: [
+            "eb-atlas-card-holder-1.jpg",
+            "eb-atlas-card-holder-2.jpg",
+            "eb-atlas-card-holder-3.jpg",
+            "eb-atlas-card-holder-4.jpg",
+            "eb-atlas-card-holder-5.jpg",
+            "eb-atlas-card-holder-6.jpg"
+        ],
+        description: "A compact leather card holder featuring multiple card slots, a magnetic closure, and an expandable compartment for cash and coins. Designed for effortless everyday organization.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Leather"
+                ],
+                [
+                    "Colours",
+                    "Black, Dark Blue, Brown, Silver, Red, Green"
+                ],
+                [
+                    "Features",
+                    "Premium leather finish · Magnetic closure · Multiple card slots · Expandable storage compartment · Compact design · Signature embossed logo"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagLaptopBriefcase135Inch: {
+        id: "EM-BAG-030",
+        name: "Laptop Briefcase 13.5 inch",
+        price: 2300,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Dark Blue",
+                "quantity": 1,
+                "price": 2300
+            },
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 2300
+            },
+            {
+                "label": "Beige",
+                "quantity": 1,
+                "price": 2300
+            },
+            {
+                "label": "Orange",
+                "quantity": 1,
+                "price": 2300,
+                "available": false
+            },
+            {
+                "label": "Taupe",
+                "quantity": 1,
+                "price": 2300
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 2300,
+                "available": false
+            },
+            {
+                "label": "Gray",
+                "quantity": 1,
+                "price": 2300,
+                "available": false
+            }
+        ],
+        images: [
+            "eb-laptop-briefcase-13-5-inch-1.jpg",
+            "eb-laptop-briefcase-13-5-inch-2.jpg",
+            "eb-laptop-briefcase-13-5-inch-3.jpg",
+            "eb-laptop-briefcase-13-5-inch-4.jpg",
+            "eb-laptop-briefcase-13-5-inch-5.jpg",
+            "eb-laptop-briefcase-13-5-inch-6.jpg"
+        ],
+        description: "A sleek and functional briefcase designed to keep work essentials organized and protected. Featuring a structured silhouette, secure zip-top closure, dual carry handles, and a detachable shoulder strap, it offers versatile carrying options for daily commutes, business meetings, and travel.",
+        details: {
+            productDetails: [
+                [
+                    "Colours",
+                    "Dark Blue, Black, Beige, Orange, Taupe, Brown, Gray"
+                ],
+                [
+                    "Features",
+                    "Spacious main compartment · Dedicated laptop storage section · Secure zip-top closure · Dual carry handles · Detachable and adjustable shoulder strap · Padded shoulder support · Structured design for added protection · Durable metal hardware · Lightweight and easy to carry · Suitable for work, travel, and everyday use"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagFannyPack: {
+        id: "EM-BAG-031",
+        name: "Fanny Pack",
+        price: 1200,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Grey",
+                "quantity": 1,
+                "price": 1200,
+                "available": false
+            },
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 1200
+            }
+        ],
+        images: [
+            "eb-fanny-pack-1.jpg",
+            "eb-fanny-pack-2.jpg",
+            "eb-fanny-pack-3.jpg"
+        ],
+        description: "A compact sling bag designed for everyday convenience, featuring multiple zip compartments, an adjustable shoulder strap, and an organized interior layout. Its lightweight construction and practical storage options make it ideal for carrying daily essentials while keeping them easily accessible.",
+        details: {
+            productDetails: [
+                [
+                    "Colours",
+                    "Grey, Black"
+                ],
+                [
+                    "Features",
+                    "Spacious main compartment · Front zip pocket for quick-access items · Interior zip pocket for secure storage · Multiple organizer compartments · Adjustable shoulder strap · Secure buckle closure · Lightweight and comfortable to carry · Durable zipper closures · Compact everyday size · Organized storage layout for essentials"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagGraceShoulderBag: {
+        id: "EM-BAG-032",
+        name: "Grace Shoulder Bag",
+        price: 3600,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 3600
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 3600
+            },
+            {
+                "label": "Blue",
+                "quantity": 1,
+                "price": 3600
+            },
+            {
+                "label": "Red",
+                "quantity": 1,
+                "price": 3600
+            },
+            {
+                "label": "Green",
+                "quantity": 1,
+                "price": 3600
+            },
+            {
+                "label": "Maroon",
+                "quantity": 1,
+                "price": 3600
+            },
+            {
+                "label": "Light Blue",
+                "quantity": 1,
+                "price": 3600
+            }
+        ],
+        images: [
+            "eb-grace-shoulder-bag-1.jpg",
+            "eb-grace-shoulder-bag-2.jpg",
+            "eb-grace-shoulder-bag-3.jpg",
+            "eb-grace-shoulder-bag-4.jpg",
+            "eb-grace-shoulder-bag-5.jpg",
+            "eb-grace-shoulder-bag-6.jpg"
+        ],
+        description: "A structured shoulder bag featuring detailed woven-inspired panel accents, dual carry handles, and a spacious zippered main compartment. Designed with a clean silhouette and practical interior organization, it offers a balanced blend of everyday functionality and refined craftsmanship.",
+        details: {
+            productDetails: [
+                [
+                    "Colours",
+                    "Black, Brown, Blue, Red, Green, Maroon, Light Blue"
+                ],
+                [
+                    "Features",
+                    "Structured rectangular silhouette for a polished look · Spacious main compartment with secure zip closure · Interior zip pocket for organizing essentials · Dual shoulder straps for comfortable carrying · Decorative woven-inspired front panel detailing · Durable textured exterior finish · Compact yet roomy design suitable for daily use · Reinforced handles and sturdy construction · Multiple color and pattern variants available · Ideal for work, casual outings, and everyday carry"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagAriaHoboBag: {
+        id: "EM-BAG-033",
+        name: "Aria Hobo Bag",
+        price: 3100,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 3100
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 3100
+            },
+            {
+                "label": "Mustard",
+                "quantity": 1,
+                "price": 3100
+            },
+            {
+                "label": "Beige",
+                "quantity": 1,
+                "price": 3100
+            },
+            {
+                "label": "Light Brown",
+                "quantity": 1,
+                "price": 3100
+            },
+            {
+                "label": "Grey",
+                "quantity": 1,
+                "price": 3100
+            }
+        ],
+        images: [
+            "eb-aria-hobo-bag-1.jpg",
+            "eb-aria-hobo-bag-2.jpg",
+            "eb-aria-hobo-bag-3.jpg",
+            "eb-aria-hobo-bag-4.jpg",
+            "eb-aria-hobo-bag-5.jpg",
+            "eb-aria-hobo-bag-6.jpg"
+        ],
+        description: "a minimalist shoulder bag crafted from premium faux leather with a soft, slouchy silhouette. Designed for everyday carry, it features an adjustable shoulder strap, magnetic snap closure, and a spacious interior with organized storage compartments for daily essentials.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Leather"
+                ],
+                [
+                    "Colours",
+                    "Black, Brown, Mustard, Beige, Light Brown, Grey"
+                ],
+                [
+                    "Features",
+                    "• Premium faux leather construction · • Signature Endless Knot logo detail · • Soft hobo silhouette · • Adjustable shoulder strap with buckle detail · • Magnetic snap closure · • Spacious main compartment · • Interior zip pocket for valuables · • Dual interior slip pockets for organization · • Lightweight and comfortable shoulder carry · • Suitable for everyday use, work, travel, and casual outings"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagSuedeHoboBag: {
+        id: "EM-BAG-034",
+        name: "Suede Hobo Bag",
+        price: 3100,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Slate Blue",
+                "quantity": 1,
+                "price": 3100,
+                "available": false
+            },
+            {
+                "label": "White",
+                "quantity": 1,
+                "price": 3100
+            },
+            {
+                "label": "Beige",
+                "quantity": 1,
+                "price": 3100
+            },
+            {
+                "label": "Taupe",
+                "quantity": 1,
+                "price": 3100,
+                "available": false
+            }
+        ],
+        images: [
+            "eb-suede-hobo-bag-1.jpg",
+            "eb-suede-hobo-bag-2.jpg",
+            "eb-suede-hobo-bag-3.jpg",
+            "eb-suede-hobo-bag-4.jpg"
+        ],
+        description: "Premium suede tote featuring a detachable inner purse, magnetic button closure, and spacious interior. Designed for everyday elegance, organization, and comfort.",
+        details: {
+            productDetails: [
+                [
+                    "Colours",
+                    "Slate Blue, White, Beige, Taupe"
+                ],
+                [
+                    "Features",
+                    "Premium suede finish · Detachable purse included · Magnetic closure · Spacious interior · Lightweight & versatile"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagTravelPurse: {
+        id: "EM-BAG-035",
+        name: "Travel Purse",
+        price: 2100,
+        stock: 5,
+        category: "Wallets & Purses",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Dragon Red",
+                "quantity": 1,
+                "price": 2100,
+                "available": false
+            },
+            {
+                "label": "Black & Crimson",
+                "quantity": 1,
+                "price": 2100
+            },
+            {
+                "label": "Ivory Medallion",
+                "quantity": 1,
+                "price": 2100
+            },
+            {
+                "label": "Silver Wave",
+                "quantity": 1,
+                "price": 2100
+            },
+            {
+                "label": "Midnight Black",
+                "quantity": 1,
+                "price": 2100
+            },
+            {
+                "label": "Royal Turquoise",
+                "quantity": 1,
+                "price": 2100,
+                "available": false
+            },
+            {
+                "label": "Mocha Heritage",
+                "quantity": 1,
+                "price": 2100
+            }
+        ],
+        images: [
+            "eb-travel-purse-1.jpg",
+            "eb-travel-purse-2.jpg",
+            "eb-travel-purse-3.jpg",
+            "eb-travel-purse-4.jpg",
+            "eb-travel-purse-5.jpg",
+            "eb-travel-purse-6.jpg"
+        ],
+        description: "A statement wallet crafted from premium leather and traditional woven fabric accents. Featuring a zip-around closure, spacious compartments, and a detachable wrist strap for everyday sophistication.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Leather"
+                ],
+                [
+                    "Colours",
+                    "Dragon Red, Black & Crimson, Ivory Medallion, Silver Wave, Midnight Black, Royal Turquoise, Mocha Heritage"
+                ],
+                [
+                    "Features",
+                    "Premium leather finish · Handcrafted patterned fabric panel · Zip-around closure · Multiple card slots · Coin zip pocket · Detachable wrist strap · Travel-friendly organization"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagCloudstoneTote: {
+        id: "EM-BAG-036",
+        name: "Cloudstone Tote",
+        price: 4300,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Design 1 (photo 1)",
+                "quantity": 1,
+                "price": 4300
+            },
+            {
+                "label": "Design 2 (photo 2)",
+                "quantity": 1,
+                "price": 4300
+            },
+            {
+                "label": "Design 3 (photo 3)",
+                "quantity": 1,
+                "price": 4300
+            }
+        ],
+        images: [
+            "eb-cloudstone-tote-1.jpg",
+            "eb-cloudstone-tote-2.jpg",
+            "eb-cloudstone-tote-3.jpg"
+        ],
+        description: "A spacious tote bag featuring a signature patterned fabric exterior with textured trim and adjustable buckle accents. Designed with a structured silhouette and a roomy zippered interior, it offers ample space for daily essentials while maintaining a polished and versatile look.",
+        details: {
+            productDetails: [
+                [
+                    "Designs",
+                    "Design 1 (photo 1), Design 2 (photo 2), Design 3 (photo 3)"
+                ],
+                [
+                    "Features",
+                    "Signature patterned fabric exterior · Structured tote silhouette · Textured trim and handles · Adjustable buckle detailing · Spacious main compartment · Interior zip pocket · Interior slip pockets · Secure zip-top closure · Comfortable shoulder-length handles · Suitable for work, travel, and everyday use"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagRolltopBackpack: {
+        id: "EM-BAG-037",
+        name: "Rolltop Backpack",
+        price: 2900,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Design 1 (photo 2)",
+                "quantity": 1,
+                "price": 2900
+            },
+            {
+                "label": "Design 2 (photo 1)",
+                "quantity": 1,
+                "price": 2900
+            }
+        ],
+        images: [
+            "eb-rolltop-backpack-1.jpg",
+            "eb-rolltop-backpack-2.jpg",
+            "eb-rolltop-backpack-3.jpg"
+        ],
+        description: "A stylish rolltop backpack designed for everyday adventures, work, and travel. Featuring a distinctive patterned front panel, adjustable buckle accents, and a secure drawstring-and-flap closure, it blends classic design with practical functionality. The spacious interior offers plenty of room for daily essentials, while multiple compartments help keep everything organized on the go.",
+        details: {
+            productDetails: [
+                [
+                    "Designs",
+                    "Design 1 (photo 2), Design 2 (photo 1)"
+                ],
+                [
+                    "Features",
+                    "Rolltop design with secure flap closure · Adjustable buckle detailing · Drawstring main compartment · Spacious interior for everyday essentials · Internal zip pocket for valuables · Additional interior organizer pockets · Side slip pockets for quick-access items · Padded and adjustable shoulder straps · Comfortable back panel for daily carry · Ideal for work, college, travel, and casual use · Structured yet lightweight construction · Distinctive patterned front panel for a unique look"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagUtilityDuffleBag: {
+        id: "EM-BAG-038",
+        name: "Utility Duffle Bag",
+        price: 2400,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Design 1 (photo 1)",
+                "quantity": 1,
+                "price": 2400,
+                "available": false
+            },
+            {
+                "label": "Design 2 (photo 2)",
+                "quantity": 1,
+                "price": 2400
+            },
+            {
+                "label": "Design 3 (photo 3)",
+                "quantity": 1,
+                "price": 2400
+            },
+            {
+                "label": "Design 4 (photo 4)",
+                "quantity": 1,
+                "price": 2400
+            },
+            {
+                "label": "Design 5 (photo 5)",
+                "quantity": 1,
+                "price": 2400
+            },
+            {
+                "label": "Design 6 (photo 6)",
+                "quantity": 1,
+                "price": 2400
+            },
+            {
+                "label": "Design 7",
+                "quantity": 1,
+                "price": 2400
+            },
+            {
+                "label": "Design 8",
+                "quantity": 1,
+                "price": 2400
+            }
+        ],
+        images: [
+            "eb-utility-duffle-bag-1.jpg",
+            "eb-utility-duffle-bag-2.jpg",
+            "eb-utility-duffle-bag-3.jpg",
+            "eb-utility-duffle-bag-4.jpg",
+            "eb-utility-duffle-bag-5.jpg",
+            "eb-utility-duffle-bag-6.jpg"
+        ],
+        description: "A versatile backpack featuring a spacious main compartment, internal divider sleeve, Top-access zip opening, adjustable compression straps, padded shoulder straps, and multiple carry options. The design provides organized storage while maintaining a compact profile, making it suitable for carrying daily essentials, travel gear, documents, and electronic devices.",
+        details: {
+            productDetails: [
+                [
+                    "Designs",
+                    "Design 1 (photo 1), Design 2 (photo 2), Design 3 (photo 3), Design 4 (photo 4), Design 5 (photo 5), Design 6 (photo 6), Design 7, Design 8"
+                ],
+                [
+                    "Features",
+                    "Large main storage compartment · Internal divider sleeve · Top zip-access opening · Adjustable side compression straps · Padded shoulder straps · Top carry handle · Multiple attachment points · Secure buckle and zip closures · Durable construction · Comfortable ergonomic design · Suitable for daily use and travel"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagCrescentShoulderBag: {
+        id: "EM-BAG-039",
+        name: "Crescent Shoulder Bag",
+        price: 1800,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Dark Blue",
+                "quantity": 1,
+                "price": 1800
+            },
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 1800
+            },
+            {
+                "label": "Brown",
+                "quantity": 1,
+                "price": 1800
+            }
+        ],
+        images: [
+            "eb-crescent-shoulder-bag-1.jpg",
+            "eb-crescent-shoulder-bag-2.jpg",
+            "eb-crescent-shoulder-bag-3.jpg"
+        ],
+        description: "A compact shoulder bag featuring a curved silhouette, flap-top closure with twist-lock hardware, single shoulder strap, spacious main compartment, and an internal zip pocket for organizing small essentials. The structured design offers convenient everyday storage while maintaining a sleek and elegant profile.",
+        details: {
+            productDetails: [
+                [
+                    "Colours",
+                    "Dark Blue, Black, Brown"
+                ],
+                [
+                    "Features",
+                    "Flap-top design with twist-lock closure · Spacious main compartment · Internal zip pocket · Structured silhouette · Single shoulder strap · Compact everyday size · Lightweight construction · Easy-access storage · Secure closure system · Suitable for daily essentials"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagClassicSatchel: {
+        id: "EM-BAG-040",
+        name: "Classic Satchel",
+        price: 3100,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Design 1 (photo 1)",
+                "quantity": 1,
+                "price": 3100
+            },
+            {
+                "label": "Design 2 (photo 2)",
+                "quantity": 1,
+                "price": 3100
+            },
+            {
+                "label": "Design 3 (photo 3)",
+                "quantity": 1,
+                "price": 3100
+            },
+            {
+                "label": "Design 4 (photo 4)",
+                "quantity": 1,
+                "price": 3100
+            }
+        ],
+        images: [
+            "eb-classic-satchel-1.jpg",
+            "eb-classic-satchel-2.jpg",
+            "eb-classic-satchel-3.jpg",
+            "eb-classic-satchel-4.jpg"
+        ],
+        description: "A structured satchel featuring a patterned exterior, dual top handles, detachable shoulder strap, secure zip-top closure, and a spacious interior with multiple compartments for organized storage. Designed for everyday use, it offers the flexibility of carrying by hand or wearing over the shoulder while maintaining a clean and polished silhouette.",
+        details: {
+            productDetails: [
+                [
+                    "Designs",
+                    "Design 1 (photo 1), Design 2 (photo 2), Design 3 (photo 3), Design 4 (photo 4)"
+                ],
+                [
+                    "Features",
+                    "Structured satchel design · Dual top carry handles · Detachable and adjustable shoulder strap · Secure zip-top closure · Multiple interior compartments · Dedicated zip pocket for small essentials · Spacious main storage area · Reinforced base with protective feet · Lightweight and easy to carry · Suitable for daily use, work, and casual outings"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagLuxeTote: {
+        id: "EM-BAG-041",
+        name: "Luxe Tote",
+        price: 4300,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Dark Blue",
+                "quantity": 1,
+                "price": 4300
+            },
+            {
+                "label": "Burgundy",
+                "quantity": 1,
+                "price": 4300
+            },
+            {
+                "label": "Grey",
+                "quantity": 1,
+                "price": 4300,
+                "available": false
+            },
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 4300,
+                "available": false
+            },
+            {
+                "label": "Mustard",
+                "quantity": 1,
+                "price": 4300,
+                "available": false
+            }
+        ],
+        images: [
+            "eb-luxe-tote-1.jpg",
+            "eb-luxe-tote-2.jpg",
+            "eb-luxe-tote-3.jpg",
+            "eb-luxe-tote-4.jpg",
+            "eb-luxe-tote-5.jpg"
+        ],
+        description: "A structured black tote crafted with a refined silhouette, accented by gold-tone hardware and a subtle heritage-inspired central motif. The clean lines, dual carry handles, and detachable shoulder strap create a versatile design that transitions effortlessly from workdays to evening outings. The spacious interior features multiple compartments and pockets for organized storage, while the elegant matte finish adds a sophisticated, timeless appeal.",
+        details: {
+            productDetails: [
+                [
+                    "Colours",
+                    "Dark Blue, Burgundy, Grey, Black, Mustard"
+                ],
+                [
+                    "Features",
+                    "Structured tote bag design · Dual top handles for hand carry · Detachable and adjustable shoulder strap · Spacious main compartment · Internal zip divider compartment · Multiple interior slip pockets · Secure top zipper closure · Gold-tone hardware accents · Durable, easy-to-maintain exterior · Suitable for work, travel, and daily use"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagMoonBag: {
+        id: "EM-BAG-042",
+        name: "Moon Bag",
+        price: 1200,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Mustard",
+                "quantity": 1,
+                "price": 1200
+            },
+            {
+                "label": "Burgundy",
+                "quantity": 1,
+                "price": 1200,
+                "available": false
+            }
+        ],
+        images: [
+            "eb-moon-bag-1.jpg",
+            "eb-moon-bag-2.jpg",
+            "eb-moon-bag-3.jpg"
+        ],
+        description: "A lightweight crescent-shaped sling bag designed for everyday convenience. Featuring a spacious main compartment, multiple zippered pockets, and an adjustable shoulder strap, it offers practical storage in a sleek and versatile silhouette.",
+        details: {
+            productDetails: [
+                [
+                    "Colours",
+                    "Mustard, Burgundy"
+                ],
+                [
+                    "Features",
+                    "Crescent-shaped design · Spacious main compartment · Multiple zippered pockets · Adjustable shoulder strap · Lightweight construction · Easy-access storage · Comfortable everyday carry · Available in multiple variants"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagEverydayTote: {
+        id: "EM-BAG-043",
+        name: "Everyday Tote",
+        price: 1500,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Grey",
+                "quantity": 1,
+                "price": 1500
+            },
+            {
+                "label": "Beige",
+                "quantity": 1,
+                "price": 1500
+            },
+            {
+                "label": "Taupe",
+                "quantity": 1,
+                "price": 1500
+            },
+            {
+                "label": "Dark Blue",
+                "quantity": 1,
+                "price": 1500
+            },
+            {
+                "label": "Orange",
+                "quantity": 1,
+                "price": 1500
+            },
+            {
+                "label": "Maroon",
+                "quantity": 1,
+                "price": 1500
+            },
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 1500
+            }
+        ],
+        images: [
+            "eb-everyday-tote-1.jpg",
+            "eb-everyday-tote-2.jpg",
+            "eb-everyday-tote-3.jpg",
+            "eb-everyday-tote-4.jpg",
+            "eb-everyday-tote-5.jpg",
+            "eb-everyday-tote-6.jpg"
+        ],
+        description: "A spacious tote bag designed for daily organization and convenience. Featuring a structured silhouette, secure zip-top closure, multiple interior compartments, and sturdy shoulder handles, it offers ample space for carrying essentials while keeping them neatly arranged.",
+        details: {
+            productDetails: [
+                [
+                    "Colours",
+                    "Grey, Beige, Taupe, Dark Blue, Orange, Maroon, Black"
+                ],
+                [
+                    "Features",
+                    "Spacious main compartment · Secure zip-top closure · Multiple interior organizer pockets · Dedicated divider compartment · Structured shape for better organization · Comfortable shoulder handles · Durable construction · Easy-access interior storage · Lightweight design · Suitable for everyday use and work essentials"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagSuedeToteBag: {
+        id: "EM-BAG-044",
+        name: "Suede Tote Bag",
+        price: 2180,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Taupe",
+                "quantity": 1,
+                "price": 2180
+            },
+            {
+                "label": "Light Blue",
+                "quantity": 1,
+                "price": 2180
+            },
+            {
+                "label": "Beige",
+                "quantity": 1,
+                "price": 2180
+            }
+        ],
+        images: [
+            "eb-suede-tote-bag-1.jpg",
+            "eb-suede-tote-bag-2.jpg",
+            "eb-suede-tote-bag-3.jpg"
+        ],
+        description: "A sophisticated suede tote designed for everyday elegance and practicality. Crafted from soft suede fabric and finished with a distinctive genuine leather Tibetan-inspired logo, this spacious tote features a dedicated laptop sleeve, secure zip closure, and thoughtfully designed compartments for effortless organization.",
+        details: {
+            productDetails: [
+                [
+                    "Material",
+                    "Leather"
+                ],
+                [
+                    "Colours",
+                    "Taupe, Light Blue, Beige"
+                ],
+                [
+                    "Features",
+                    "Premium suede fabric · Genuine leather logo detailing · Separate padded laptop sleeve compartment · Spacious main compartment · Secure zip closure · Comfortable dual carry handles · Dry clean only · Ideal for work, everyday use, and casual outings"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
+    bagMetroTote: {
+        id: "EM-BAG-045",
+        name: "Metro Tote",
+        price: 2800,
+        stock: 5,
+        category: "Bags",
+        collection: "lifestyle",
+        wholesale: true,
+        packOptions: [
+            {
+                "label": "Black",
+                "quantity": 1,
+                "price": 2800
+            },
+            {
+                "label": "Cool Grey",
+                "quantity": 1,
+                "price": 2800
+            },
+            {
+                "label": "Dark Blue",
+                "quantity": 1,
+                "price": 2800
+            }
+        ],
+        images: [
+            "eb-metro-tote-1.jpg",
+            "eb-metro-tote-2.jpg",
+            "eb-metro-tote-3.jpg"
+        ],
+        description: "A lightweight tote bag crafted from durable textured fabric with a subtle woven pattern and spacious interior. Designed for everyday carry, it features multiple organizer pockets, a detachable zip pouch, secure zip closure, and comfortable shoulder straps for work, travel, shopping, or daily essentials.",
+        details: {
+            productDetails: [
+                [
+                    "Colours",
+                    "Black, Cool Grey, Dark Blue"
+                ],
+                [
+                    "Features",
+                    "Durable textured fabric construction · Spacious main compartment · Secure zip-top closure · Multiple interior organizer pockets · Detachable zip pouch included · Interior key holder strap · Comfortable shoulder handles · Lightweight and easy to carry · Organized storage for essentials · Suitable for work, travel, and daily use"
+                ]
+            ],
+            careInstructions: [
+                "Wipe clean with a soft, dry or slightly damp cloth.",
+                "Do not machine wash or soak in water.",
+                "Keep away from direct heat and prolonged sunlight.",
+                "Store in a dust bag or cool, dry place, stuffed lightly to keep its shape."
+            ],
+            shipping: [
+                "🚚 Free Shipping across India",
+                "📦 Processing time: 2–3 business days",
+                "🚚 Estimated delivery: 5–10 business days"
+            ]
+        }
+    },
 };
