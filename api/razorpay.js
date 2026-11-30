@@ -2060,6 +2060,1223 @@ const CATALOG = {
     "price": 599,
     "stock": 10,
     "packs": []
+  },
+  "Bifold Wallet": {
+    "id": "EM-BAG-005",
+    "price": 850,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Design 1 (photo 2)",
+        "quantity": 1,
+        "price": 850
+      },
+      {
+        "label": "Design 2 (photo 3)",
+        "quantity": 1,
+        "price": 850
+      },
+      {
+        "label": "Design 3 (photo 4)",
+        "quantity": 1,
+        "price": 850
+      },
+      {
+        "label": "Design 4 (photo 5)",
+        "quantity": 1,
+        "price": 850
+      },
+      {
+        "label": "Design 5 (photo 6)",
+        "quantity": 1,
+        "price": 850
+      }
+    ]
+  },
+  "Compact Wallet": {
+    "id": "EM-BAG-006",
+    "price": 1100,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Design 1 (photo 2)",
+        "quantity": 1,
+        "price": 1100
+      },
+      {
+        "label": "Design 2 (photo 3)",
+        "quantity": 1,
+        "price": 1100
+      },
+      {
+        "label": "Design 3 (photo 4)",
+        "quantity": 1,
+        "price": 1100
+      },
+      {
+        "label": "Design 4 (photo 5)",
+        "quantity": 1,
+        "price": 1100
+      },
+      {
+        "label": "Design 5 (photo 6)",
+        "quantity": 1,
+        "price": 1100
+      },
+      {
+        "label": "Design 6",
+        "quantity": 1,
+        "price": 1100
+      },
+      {
+        "label": "Design 7 (photo 1)",
+        "quantity": 1,
+        "price": 1100
+      },
+      {
+        "label": "Design 8",
+        "quantity": 1,
+        "price": 1100
+      },
+      {
+        "label": "Design 9",
+        "quantity": 1,
+        "price": 1100
+      },
+      {
+        "label": "Design 10",
+        "quantity": 1,
+        "price": 1100
+      },
+      {
+        "label": "Design 11",
+        "quantity": 1,
+        "price": 1100
+      }
+    ]
+  },
+  "Pocket Wallet": {
+    "id": "EM-BAG-007",
+    "price": 1000,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Design 1 (photo 1)",
+        "quantity": 1,
+        "price": 1000
+      },
+      {
+        "label": "Design 2 (photo 2)",
+        "quantity": 1,
+        "price": 1000
+      },
+      {
+        "label": "Design 3 (photo 3)",
+        "quantity": 1,
+        "price": 1000
+      },
+      {
+        "label": "Design 4 (photo 4)",
+        "quantity": 1,
+        "price": 1000
+      },
+      {
+        "label": "Design 5 (photo 5)",
+        "quantity": 1,
+        "price": 1000
+      },
+      {
+        "label": "Design 6 (photo 6)",
+        "quantity": 1,
+        "price": 1000
+      },
+      {
+        "label": "Design 7",
+        "quantity": 1,
+        "price": 1000
+      },
+      {
+        "label": "Design 9",
+        "quantity": 1,
+        "price": 1000
+      },
+      {
+        "label": "Design 11",
+        "quantity": 1,
+        "price": 1000
+      },
+      {
+        "label": "Design 12",
+        "quantity": 1,
+        "price": 1000
+      },
+      {
+        "label": "Design 13",
+        "quantity": 1,
+        "price": 1000
+      },
+      {
+        "label": "Design 14",
+        "quantity": 1,
+        "price": 1000
+      },
+      {
+        "label": "Design 15",
+        "quantity": 1,
+        "price": 1000
+      }
+    ]
+  },
+  "Long Wallet": {
+    "id": "EM-BAG-008",
+    "price": 1900,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Brown",
+        "quantity": 1,
+        "price": 1900
+      },
+      {
+        "label": "Gold",
+        "quantity": 1,
+        "price": 1900
+      }
+    ]
+  },
+  "Hybrid Canvas Tote-Pack": {
+    "id": "EM-BAG-009",
+    "price": 2800,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 2800
+      },
+      {
+        "label": "Grey",
+        "quantity": 1,
+        "price": 2800
+      },
+      {
+        "label": "Mustard",
+        "quantity": 1,
+        "price": 2800
+      },
+      {
+        "label": "Maroon",
+        "quantity": 1,
+        "price": 2800
+      },
+      {
+        "label": "Blue",
+        "quantity": 1,
+        "price": 2800
+      }
+    ]
+  },
+  "Zip Purse": {
+    "id": "EM-BAG-010",
+    "price": 1600,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Mustard",
+        "quantity": 1,
+        "price": 1600
+      },
+      {
+        "label": "Maroon",
+        "quantity": 1,
+        "price": 1600
+      },
+      {
+        "label": "Brown",
+        "quantity": 1,
+        "price": 1600
+      },
+      {
+        "label": "Blue",
+        "quantity": 1,
+        "price": 1600
+      },
+      {
+        "label": "Mustard 2",
+        "quantity": 1,
+        "price": 1600
+      },
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 1600
+      },
+      {
+        "label": "Orange 2",
+        "quantity": 1,
+        "price": 1600
+      },
+      {
+        "label": "Brown 2",
+        "quantity": 1,
+        "price": 1600
+      }
+    ]
+  },
+  "Two Sided Purse": {
+    "id": "EM-BAG-011",
+    "price": 2200,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Design 1 (photo 1)",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Design 2 (photo 2)",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Design 3 (photo 3)",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Design 4 (photo 4)",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Design 7",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Design 9",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Design 11",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Design 12",
+        "quantity": 1,
+        "price": 2200
+      }
+    ]
+  },
+  "Nor Wallet": {
+    "id": "EM-BAG-012",
+    "price": 1250,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 1250
+      },
+      {
+        "label": "Brown",
+        "quantity": 1,
+        "price": 1250
+      }
+    ]
+  },
+  "Printed Hobo Bag": {
+    "id": "EM-BAG-013",
+    "price": 4300,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Cream",
+        "quantity": 1,
+        "price": 4300
+      },
+      {
+        "label": "Maroon",
+        "quantity": 1,
+        "price": 4300
+      },
+      {
+        "label": "Blue",
+        "quantity": 1,
+        "price": 4300
+      },
+      {
+        "label": "Silver",
+        "quantity": 1,
+        "price": 4300
+      },
+      {
+        "label": "Brown",
+        "quantity": 1,
+        "price": 4300
+      },
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 4300
+      },
+      {
+        "label": "Red",
+        "quantity": 1,
+        "price": 4300
+      },
+      {
+        "label": "Gray",
+        "quantity": 1,
+        "price": 4300
+      },
+      {
+        "label": "Mustard",
+        "quantity": 1,
+        "price": 4300
+      },
+      {
+        "label": "Light Brown",
+        "quantity": 1,
+        "price": 4300
+      },
+      {
+        "label": "Ivory",
+        "quantity": 1,
+        "price": 4300
+      }
+    ]
+  },
+  "Mini Top Handle Bag": {
+    "id": "EM-BAG-014",
+    "price": 2800,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Crimson",
+        "quantity": 1,
+        "price": 2800
+      }
+    ]
+  },
+  "Spacious Sling Bag": {
+    "id": "EM-BAG-015",
+    "price": 1700,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Olive",
+        "quantity": 1,
+        "price": 1700
+      },
+      {
+        "label": "Maroon",
+        "quantity": 1,
+        "price": 1700
+      },
+      {
+        "label": "Grey",
+        "quantity": 1,
+        "price": 1700
+      },
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 1700
+      },
+      {
+        "label": "Silver",
+        "quantity": 1,
+        "price": 1700
+      }
+    ]
+  },
+  "Kota Tote": {
+    "id": "EM-BAG-016",
+    "price": 1450,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 1450
+      },
+      {
+        "label": "Tan",
+        "quantity": 1,
+        "price": 1450
+      }
+    ]
+  },
+  "Dual Sling Bag": {
+    "id": "EM-BAG-017",
+    "price": 2200,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Brown",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Maroon",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Red",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Blue",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Hazel",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Orange",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Navy",
+        "quantity": 1,
+        "price": 2200
+      }
+    ]
+  },
+  "Gochen Shoulder Bag": {
+    "id": "EM-BAG-018",
+    "price": 3300,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Beige",
+        "quantity": 1,
+        "price": 3300
+      },
+      {
+        "label": "Maroon",
+        "quantity": 1,
+        "price": 3300
+      },
+      {
+        "label": "Green",
+        "quantity": 1,
+        "price": 3300
+      },
+      {
+        "label": "Blue",
+        "quantity": 1,
+        "price": 3300
+      }
+    ]
+  },
+  "Mini Moon Bag": {
+    "id": "EM-BAG-019",
+    "price": 1300,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 1300
+      },
+      {
+        "label": "Tan",
+        "quantity": 1,
+        "price": 1300
+      },
+      {
+        "label": "Navy",
+        "quantity": 1,
+        "price": 1300
+      }
+    ]
+  },
+  "Embossed Tote Bag": {
+    "id": "EM-BAG-020",
+    "price": 3700,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 3700
+      },
+      {
+        "label": "Brown",
+        "quantity": 1,
+        "price": 3700
+      },
+      {
+        "label": "Light Brown",
+        "quantity": 1,
+        "price": 3700
+      }
+    ]
+  },
+  "Ultimate Backpack": {
+    "id": "EM-BAG-021",
+    "price": 3300,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Beige",
+        "quantity": 1,
+        "price": 3300
+      },
+      {
+        "label": "Brown",
+        "quantity": 1,
+        "price": 3300
+      }
+    ]
+  },
+  "Muse Hobo Bag": {
+    "id": "EM-BAG-022",
+    "price": 4600,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Light Brown",
+        "quantity": 1,
+        "price": 4600
+      },
+      {
+        "label": "Burgundy",
+        "quantity": 1,
+        "price": 4600
+      },
+      {
+        "label": "Brown",
+        "quantity": 1,
+        "price": 4600
+      },
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 4600
+      }
+    ]
+  },
+  "Traverse Bag": {
+    "id": "EM-BAG-023",
+    "price": 3000,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 3000
+      },
+      {
+        "label": "Beige",
+        "quantity": 1,
+        "price": 3000
+      }
+    ]
+  },
+  "Mini Compact Backpack": {
+    "id": "EM-BAG-024",
+    "price": 1700,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Gray",
+        "quantity": 1,
+        "price": 1700
+      },
+      {
+        "label": "Beige",
+        "quantity": 1,
+        "price": 1700
+      },
+      {
+        "label": "Green",
+        "quantity": 1,
+        "price": 1700
+      },
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 1700
+      },
+      {
+        "label": "Yellow",
+        "quantity": 1,
+        "price": 1700
+      },
+      {
+        "label": "Silver",
+        "quantity": 1,
+        "price": 1700
+      },
+      {
+        "label": "Light Blue",
+        "quantity": 1,
+        "price": 1700
+      }
+    ]
+  },
+  "Compact Backpack": {
+    "id": "EM-BAG-025",
+    "price": 2200,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Tan",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Grey",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Slate Blue",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Brown",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Lime",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 2200
+      },
+      {
+        "label": "Olive",
+        "quantity": 1,
+        "price": 2200
+      }
+    ]
+  },
+  "Laptop Backpack": {
+    "id": "EM-BAG-026",
+    "price": 3100,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 3100
+      },
+      {
+        "label": "Grey",
+        "quantity": 1,
+        "price": 3100
+      },
+      {
+        "label": "Light Brown",
+        "quantity": 1,
+        "price": 3100
+      },
+      {
+        "label": "Lime",
+        "quantity": 1,
+        "price": 3100
+      },
+      {
+        "label": "Beige",
+        "quantity": 1,
+        "price": 3100
+      }
+    ]
+  },
+  "Mini Bag": {
+    "id": "EM-BAG-027",
+    "price": 3100,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Light Brown",
+        "quantity": 1,
+        "price": 3100
+      }
+    ]
+  },
+  "Messenger Bag": {
+    "id": "EM-BAG-028",
+    "price": 3300,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 3300
+      },
+      {
+        "label": "Grey",
+        "quantity": 1,
+        "price": 3300
+      },
+      {
+        "label": "Brown",
+        "quantity": 1,
+        "price": 3300
+      }
+    ]
+  },
+  "Atlas Card Holder": {
+    "id": "EM-BAG-029",
+    "price": 950,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 950
+      },
+      {
+        "label": "Brown",
+        "quantity": 1,
+        "price": 950
+      },
+      {
+        "label": "Silver",
+        "quantity": 1,
+        "price": 950
+      },
+      {
+        "label": "Green",
+        "quantity": 1,
+        "price": 950
+      }
+    ]
+  },
+  "Laptop Briefcase 13.5 inch": {
+    "id": "EM-BAG-030",
+    "price": 2300,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Dark Blue",
+        "quantity": 1,
+        "price": 2300
+      },
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 2300
+      },
+      {
+        "label": "Beige",
+        "quantity": 1,
+        "price": 2300
+      },
+      {
+        "label": "Taupe",
+        "quantity": 1,
+        "price": 2300
+      }
+    ]
+  },
+  "Fanny Pack": {
+    "id": "EM-BAG-031",
+    "price": 1200,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 1200
+      }
+    ]
+  },
+  "Grace Shoulder Bag": {
+    "id": "EM-BAG-032",
+    "price": 3600,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 3600
+      },
+      {
+        "label": "Brown",
+        "quantity": 1,
+        "price": 3600
+      },
+      {
+        "label": "Blue",
+        "quantity": 1,
+        "price": 3600
+      },
+      {
+        "label": "Red",
+        "quantity": 1,
+        "price": 3600
+      },
+      {
+        "label": "Green",
+        "quantity": 1,
+        "price": 3600
+      },
+      {
+        "label": "Maroon",
+        "quantity": 1,
+        "price": 3600
+      },
+      {
+        "label": "Light Blue",
+        "quantity": 1,
+        "price": 3600
+      }
+    ]
+  },
+  "Aria Hobo Bag": {
+    "id": "EM-BAG-033",
+    "price": 3100,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 3100
+      },
+      {
+        "label": "Brown",
+        "quantity": 1,
+        "price": 3100
+      },
+      {
+        "label": "Mustard",
+        "quantity": 1,
+        "price": 3100
+      },
+      {
+        "label": "Beige",
+        "quantity": 1,
+        "price": 3100
+      },
+      {
+        "label": "Light Brown",
+        "quantity": 1,
+        "price": 3100
+      },
+      {
+        "label": "Grey",
+        "quantity": 1,
+        "price": 3100
+      }
+    ]
+  },
+  "Suede Hobo Bag": {
+    "id": "EM-BAG-034",
+    "price": 3100,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "White",
+        "quantity": 1,
+        "price": 3100
+      },
+      {
+        "label": "Beige",
+        "quantity": 1,
+        "price": 3100
+      }
+    ]
+  },
+  "Travel Purse": {
+    "id": "EM-BAG-035",
+    "price": 2100,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Black & Crimson",
+        "quantity": 1,
+        "price": 2100
+      },
+      {
+        "label": "Ivory Medallion",
+        "quantity": 1,
+        "price": 2100
+      },
+      {
+        "label": "Silver Wave",
+        "quantity": 1,
+        "price": 2100
+      },
+      {
+        "label": "Midnight Black",
+        "quantity": 1,
+        "price": 2100
+      },
+      {
+        "label": "Mocha Heritage",
+        "quantity": 1,
+        "price": 2100
+      }
+    ]
+  },
+  "Cloudstone Tote": {
+    "id": "EM-BAG-036",
+    "price": 4300,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Design 1 (photo 1)",
+        "quantity": 1,
+        "price": 4300
+      },
+      {
+        "label": "Design 2 (photo 2)",
+        "quantity": 1,
+        "price": 4300
+      },
+      {
+        "label": "Design 3 (photo 3)",
+        "quantity": 1,
+        "price": 4300
+      }
+    ]
+  },
+  "Rolltop Backpack": {
+    "id": "EM-BAG-037",
+    "price": 2900,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Design 1 (photo 2)",
+        "quantity": 1,
+        "price": 2900
+      },
+      {
+        "label": "Design 2 (photo 1)",
+        "quantity": 1,
+        "price": 2900
+      }
+    ]
+  },
+  "Utility Duffle Bag": {
+    "id": "EM-BAG-038",
+    "price": 2400,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Design 2 (photo 2)",
+        "quantity": 1,
+        "price": 2400
+      },
+      {
+        "label": "Design 3 (photo 3)",
+        "quantity": 1,
+        "price": 2400
+      },
+      {
+        "label": "Design 4 (photo 4)",
+        "quantity": 1,
+        "price": 2400
+      },
+      {
+        "label": "Design 5 (photo 5)",
+        "quantity": 1,
+        "price": 2400
+      },
+      {
+        "label": "Design 6 (photo 6)",
+        "quantity": 1,
+        "price": 2400
+      },
+      {
+        "label": "Design 7",
+        "quantity": 1,
+        "price": 2400
+      },
+      {
+        "label": "Design 8",
+        "quantity": 1,
+        "price": 2400
+      }
+    ]
+  },
+  "Crescent Shoulder Bag": {
+    "id": "EM-BAG-039",
+    "price": 1800,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Dark Blue",
+        "quantity": 1,
+        "price": 1800
+      },
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 1800
+      },
+      {
+        "label": "Brown",
+        "quantity": 1,
+        "price": 1800
+      }
+    ]
+  },
+  "Classic Satchel": {
+    "id": "EM-BAG-040",
+    "price": 3100,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Design 1 (photo 1)",
+        "quantity": 1,
+        "price": 3100
+      },
+      {
+        "label": "Design 2 (photo 2)",
+        "quantity": 1,
+        "price": 3100
+      },
+      {
+        "label": "Design 3 (photo 3)",
+        "quantity": 1,
+        "price": 3100
+      },
+      {
+        "label": "Design 4 (photo 4)",
+        "quantity": 1,
+        "price": 3100
+      }
+    ]
+  },
+  "Luxe Tote": {
+    "id": "EM-BAG-041",
+    "price": 4300,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Dark Blue",
+        "quantity": 1,
+        "price": 4300
+      },
+      {
+        "label": "Burgundy",
+        "quantity": 1,
+        "price": 4300
+      }
+    ]
+  },
+  "Moon Bag": {
+    "id": "EM-BAG-042",
+    "price": 1200,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Mustard",
+        "quantity": 1,
+        "price": 1200
+      }
+    ]
+  },
+  "Everyday Tote": {
+    "id": "EM-BAG-043",
+    "price": 1500,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Grey",
+        "quantity": 1,
+        "price": 1500
+      },
+      {
+        "label": "Beige",
+        "quantity": 1,
+        "price": 1500
+      },
+      {
+        "label": "Taupe",
+        "quantity": 1,
+        "price": 1500
+      },
+      {
+        "label": "Dark Blue",
+        "quantity": 1,
+        "price": 1500
+      },
+      {
+        "label": "Orange",
+        "quantity": 1,
+        "price": 1500
+      },
+      {
+        "label": "Maroon",
+        "quantity": 1,
+        "price": 1500
+      },
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 1500
+      }
+    ]
+  },
+  "Suede Tote Bag": {
+    "id": "EM-BAG-044",
+    "price": 2180,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Taupe",
+        "quantity": 1,
+        "price": 2180
+      },
+      {
+        "label": "Light Blue",
+        "quantity": 1,
+        "price": 2180
+      },
+      {
+        "label": "Beige",
+        "quantity": 1,
+        "price": 2180
+      }
+    ]
+  },
+  "Metro Tote": {
+    "id": "EM-BAG-045",
+    "price": 2800,
+    "stock": 5,
+    "packs": [
+      {
+        "label": "Black",
+        "quantity": 1,
+        "price": 2800
+      },
+      {
+        "label": "Cool Grey",
+        "quantity": 1,
+        "price": 2800
+      },
+      {
+        "label": "Dark Blue",
+        "quantity": 1,
+        "price": 2800
+      }
+    ]
   }
 };
 
